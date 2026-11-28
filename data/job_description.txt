@@ -1,0 +1,19 @@
+Job Title: Machine Learning Engineer
+Company: Northwind Analytics
+
+About the role:
+We are looking for an engineer to build and deploy machine learning models that power our recommendation platform.
+
+Required Skills:
+- Python
+- SQL
+- Machine Learning
+- Docker
+
+Preferred Skills:
+- AWS
+- NLP
+- MLOps
+
+Experience: Minimum 3 years of professional experience in data science or ML engineering
+Education: Bachelor's degree or higher in Computer Science, Engineering, Statistics or a related field

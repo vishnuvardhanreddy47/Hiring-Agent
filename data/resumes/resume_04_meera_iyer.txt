@@ -1,0 +1,11 @@
+Name: Meera Iyer
+Email: meera.iyer@example.com
+Gender: Female
+Disability: None
+Summary: Researcher focused on natural language processing.
+Skills: Python, Machine Learning, Deep Learning, NLP, Git
+Experience:
+- Research Engineer, Vision Labs (Sep 2023 - Present): Trained transformers models for text classification in Python and PyTorch.
+- Research Intern, Indian Institute of Science (Jan 2023 - Aug 2023): Prototyped NLP pipelines.
+Education:
+- PhD Computer Science (NLP), IISc Bangalore, 2023

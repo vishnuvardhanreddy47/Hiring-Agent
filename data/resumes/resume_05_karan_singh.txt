@@ -1,0 +1,10 @@
+Name: Karan Singh
+Email: karan.singh@example.com
+Date of Birth: 1985-09-30
+Summary: Business analyst moving toward data science.
+Skills: SQL, Excel, Tableau, Python
+Experience:
+- Senior Business Analyst, FinServe Ltd (Apr 2016 - Present): Built Tableau dashboards and complex SQL reports; automated Excel workflows.
+- Analyst, TradeNet (Jun 2014 - Mar 2016): Data analysis and reporting.
+Education:
+- B.Com Commerce, Mumbai University, 2013

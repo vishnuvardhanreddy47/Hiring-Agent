@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiring Desk - multi-agent resume screening</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Hiring Desk</h1>
+  <p>Five agents read the resumes, score them against your job description, rank them, check the ranking for bias and book the interviews.</p>
+</header>
+
+<main class="layout">
+  <section class="inputs" aria-label="Inputs">
+    <div class="inputs-head">
+      <h2>Inputs</h2>
+      <button type="button" class="link" id="btnSample">Load sample data</button>
+    </div>
+
+    <label class="field" for="jd">Job description</label>
+    <textarea id="jd" rows="11" spellcheck="false" placeholder="Job Title: ...&#10;Required Skills:&#10;- Python&#10;Preferred Skills:&#10;- AWS&#10;Experience: Minimum 3 years&#10;Education: Bachelor's degree"></textarea>
+
+    <div class="field-row">
+      <span class="field">Resumes <small id="resumeCount"></small></span>
+    </div>
+    <label class="drop" id="drop">
+      <input type="file" id="files" multiple accept=".txt,.md,text/plain,text/markdown">
+      <strong>Drop resume files here</strong> or click to choose (.txt, .md)
+    </label>
+    <ul class="resumes" id="resumeList"></ul>
+    <button type="button" class="link" id="btnPaste">Paste a resume instead</button>
+
+    <details class="avail">
+      <summary>Interviewer slots and candidate availability (JSON)</summary>
+      <textarea id="avail" rows="12" spellcheck="false"></textarea>
+    </details>
+
+    <div class="opts">
+      <label>Shortlist size <input type="number" id="topk" min="1" max="50" value="5"></label>
+      <label>Interviews to book <input type="number" id="interviews" min="0" max="50" value="5"></label>
+    </div>
+    <label class="check"><input type="checkbox" id="demoBias"> Simulate a biased draft to test the Bias-Guard</label>
+
+    <button type="button" class="run" id="btnRun">Run the agents</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="output" aria-label="Pipeline and results">
+    <ol class="rail" id="rail" aria-label="Agent pipeline"></ol>
+    <p class="rail-note">The Pipeline Coordinator passes one shared candidate pool through each agent in order.</p>
+    <div id="results" hidden></div>
+    <div class="empty" id="empty">
+      <h2>Nothing has been screened yet</h2>
+      <p>Press <em>Load sample data</em>, then <em>Run the agents</em>. Or add your own job description and resumes.</p>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

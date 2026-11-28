@@ -1,0 +1,3 @@
+# The project runs with the Python standard library only (offline mode).
+# Optional: only needed for --use-sk (tool calls through Semantic Kernel) and --llm.
+semantic-kernel>=1.0.0

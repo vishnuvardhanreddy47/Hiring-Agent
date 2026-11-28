@@ -1,0 +1,12 @@
+Name: Sara Khan
+Email: sara.khan@example.com
+Gender: Female
+Religion: Islam
+Nationality: Indian
+Summary: Data scientist with a strong engineering bent. I am a 29-year-old mother of two returning from a career break.
+Skills: Python, SQL, Machine Learning, Docker, Kubernetes, AWS
+Experience:
+- Data Scientist, Orbit Retail (Mar 2020 - Present): Trained machine learning models in Python and scikit-learn; containerised services with Docker and Kubernetes; queried PostgreSQL warehouses with SQL.
+- Analyst, Lumen Insights (Jul 2018 - Feb 2020): Built dashboards and ran statistical analysis; deployed on AWS EC2.
+Education:
+- B.Tech Information Technology, NIT Trichy, 2018

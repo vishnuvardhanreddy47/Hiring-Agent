@@ -1,0 +1,11 @@
+Name: Rohan Verma
+Email: rohan.verma@example.com
+Age: 41
+Marital Status: Married
+Summary: Backend-leaning data professional.
+Skills: Python, SQL, Machine Learning, Git, Linux
+Experience:
+- Data Engineer, Gridline Systems (Feb 2022 - Present): Wrote Python and SQL ETL jobs; built a scikit-learn model for demand forecasting; used Git and Linux daily.
+- Software Developer, Pixel Works (Jan 2020 - Jan 2022): Developed REST APIs with Flask.
+Education:
+- B.Sc. Computer Science, Delhi University, 2019

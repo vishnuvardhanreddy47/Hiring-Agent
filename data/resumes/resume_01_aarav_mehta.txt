@@ -1,0 +1,12 @@
+Name: Aarav Mehta
+Email: aarav.mehta@example.com
+Gender: Male
+Date of Birth: 1996-04-12
+Marital Status: Single
+Summary: Machine learning engineer who ships production models for recommendation systems.
+Skills: Python, SQL, Machine Learning, Docker, AWS, NLP, MLOps, Git
+Experience:
+- ML Engineer, Acme Analytics (Jan 2021 - Present): Built NLP ranking models in Python and PyTorch; deployed with Docker on AWS SageMaker; tracked experiments with MLflow.
+- Data Scientist, BetaCorp (Jun 2018 - Dec 2020): Wrote SQL pipelines and scikit-learn machine learning models for churn prediction.
+Education:
+- M.Sc. Computer Science, IIT Delhi, 2018

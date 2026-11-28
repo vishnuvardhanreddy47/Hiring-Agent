@@ -1,0 +1,18 @@
+{
+  "interviewer_slots": [
+    {"slot_id": "S01", "date": "2026-12-02", "start": "10:00", "end": "10:45", "interviewer": "Priya Nair (Hiring Manager)"},
+    {"slot_id": "S02", "date": "2026-12-02", "start": "11:00", "end": "11:45", "interviewer": "Priya Nair (Hiring Manager)"},
+    {"slot_id": "S03", "date": "2026-12-02", "start": "14:00", "end": "14:45", "interviewer": "Dev Malhotra (Tech Lead)"},
+    {"slot_id": "S04", "date": "2026-12-03", "start": "10:00", "end": "10:45", "interviewer": "Dev Malhotra (Tech Lead)"},
+    {"slot_id": "S05", "date": "2026-12-03", "start": "15:00", "end": "15:45", "interviewer": "Priya Nair (Hiring Manager)"},
+    {"slot_id": "S06", "date": "2026-12-04", "start": "09:30", "end": "10:15", "interviewer": "Dev Malhotra (Tech Lead)"}
+  ],
+  "candidate_availability": {
+    "aarav.mehta@example.com":  [{"date": "2026-12-02", "from": "09:00", "to": "12:00"}],
+    "sara.khan@example.com":    [{"date": "2026-12-02", "from": "10:00", "to": "12:00"}, {"date": "2026-12-03", "from": "09:00", "to": "17:00"}],
+    "rohan.verma@example.com":  [{"date": "2026-12-02", "from": "13:00", "to": "16:00"}],
+    "meera.iyer@example.com":   [{"date": "2026-12-03", "from": "14:00", "to": "18:00"}],
+    "karan.singh@example.com":  [{"date": "2026-12-05", "from": "10:00", "to": "12:00"}],
+    "neha.gupta@example.com":   [{"date": "2026-12-04", "from": "09:00", "to": "11:00"}]
+  }
+}

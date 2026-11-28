@@ -1,0 +1,8 @@
+Name: Neha Gupta
+Email: neha.gupta@example.com
+Summary: Early-career developer.
+Skills: Python, Java, Git
+Experience:
+- Junior Developer, Webify (Jul 2025 - Present): Built internal tools in Python and Java.
+Education:
+- Diploma in Computer Engineering, Govt Polytechnic, 2025
